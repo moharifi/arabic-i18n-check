@@ -1,0 +1,8 @@
+{
+  "checkout": {
+    "greeting": "Welcome, {{name}}",
+    "subtotal": "Subtotal: {amount} SAR",
+    "items_one": "One item",
+    "items_other": "{{count}} items"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "checkout": {
+    "greeting": "أهلًا، {{user}}",
+    "subtotal": " ",
+    "items_one": "منتج واحد",
+    "items_other": "{{count}} منتج"
+  }
+}

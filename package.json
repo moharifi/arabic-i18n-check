@@ -1,0 +1,19 @@
+{
+  "name": "arabic-i18n-check",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Check Arabic JSON translations for missing keys, placeholder drift and incomplete plural families.",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./check.js",
+  "bin": {
+    "arabic-i18n-check": "./cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node cli.js examples/en.json examples/ar.json"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "checkout": {
+    "greeting": "أهلًا، {{name}}",
+    "subtotal": "المجموع الفرعي: {amount} ر.س",
+    "items_zero": "لا توجد منتجات",
+    "items_one": "منتج واحد",
+    "items_two": "منتجان",
+    "items_few": "{{count}} منتجات",
+    "items_many": "{{count}} منتجًا",
+    "items_other": "{{count}} منتج"
+  }
+}
